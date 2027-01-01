@@ -1,79 +1,61 @@
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=500&center=true&vCenter=true&multiline=true&width=850&height=100&lines=Hi+%F0%9F%91%8B%2C+I'm+Prakash+Meena;Tech+Enthusiast+%7C+Developer+%7C+Innovator;B.Tech+CSE+%40+IIIT+Dharwad" alt="Typing SVG" />
-</div>
+# Hi, I'm Prakash Meena 👋
 
-<p align="center">
-  <img src="https://img.shields.io/badge/From-Jaipur%2C_Rajasthan-blue?style=flat-square" />
-  <img src="https://img.shields.io/badge/College-IIIT_Dharwad-purple?style=flat-square" />
-  <img src="https://komarev.com/ghpvc/?username=Pcmhacker-piro&label=Profile+Views&color=0e75b6&style=flat" alt="views" />
-</p>
+**Computer Science undergraduate at IIIT Dharwad · Open-source contributor · Creator of Novix UI**
+
+I build developer tools and full-stack web applications, with an interest in backend engineering, system design and DevOps. I'm currently pursuing my B.Tech in Computer Science (2024–2028) and open to software engineering internship opportunities.
+
+[LinkedIn](https://www.linkedin.com/in/prakash-meena-a46906324/) · [Email](mailto:pcmeena511@gmail.com) · [LeetCode](https://leetcode.com/u/Prakash_meena/) · [Novix UI](https://novixui.com)
 
 ---
 
-### ⚡ About Me
+## Featured project — Novix UI
 
-```yaml
-name: Prakash Meena
-located_in: Jaipur, Rajasthan
-education: B.Tech Computer Science @ IIIT Dharwad
-fields_of_interest:
-  - Competitive Programming
-  - Web Development
-  - Open Source
-  - System Design
-  - DevOps
-currently_learning:
-  - MERN Stack
-  - TypeScript
-  - Python
-  - System Design
-open_source: GSSoC'26 Contributor (40+ PRs)
-reach_me: pcmeena511@gmail.com
-```
+[![Website](https://img.shields.io/badge/Website-novixui.com-2563eb?style=flat-square)](https://novixui.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Open%20Source-24292f?style=flat-square&logo=github)](https://github.com/Pcmhacker-piro/novixui)
+[![React package](https://img.shields.io/npm/v/@novix-ui/react?label=React%20package&style=flat-square)](https://www.npmjs.com/package/@novix-ui/react)
+[![CLI](https://img.shields.io/npm/v/@novix-ui/cli?label=CLI&style=flat-square)](https://www.npmjs.com/package/@novix-ui/cli)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](https://github.com/Pcmhacker-piro/novixui/blob/main/LICENSE)
 
----
+An **MIT-licensed, open-source UI library** for React 19, TypeScript and Tailwind CSS v4, built to help developers create interfaces faster.
 
-### 🛠️ Tech Stack
+- 3,600+ UI examples and 918 design previews across 80 catalog entries.
+- Reusable React components, light/dark theming, interactive playground and documentation.
+- Published React and CLI packages on npm with automated testing and release workflows.
+- Production engineering experience with CI/CD, performance optimization and uptime monitoring.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,mysql,python,typescript,tailwind,bootstrap,git,github,vscode,vercel,linux" />
-</p>
+**[Explore novixui.com](https://novixui.com) · [Source code](https://github.com/Pcmhacker-piro/novixui) · [Contribute](https://github.com/Pcmhacker-piro/novixui/blob/main/CONTRIBUTING.md)**
 
+Contributions, feedback and new ideas are welcome!
 
-### 🔀 Pull Requests & Merges
+## Open-source contributions
 
-<div align="center">
-  <img src="https://img.shields.io/badge/Total%200PRs-200-2ea44f?style=for-the-badge&logo=github" />
-  <img src="https://img.shields.io/badge/Merges-100-brightgreen?style=for-the-badge&logo=github" />
-</div>
+I enjoy debugging real-world issues and improving developer tools. My contributions include **18 merged pull requests across webpack, Turborepo and VS Code** (as of January 2027).
 
-<br/>
+| Project | Merged PRs | Selected contribution |
+| --- | ---: | --- |
+| [webpack](https://github.com/webpack/webpack/pulls?q=is%3Apr+is%3Amerged+author%3APcmhacker-piro) | 9 | [Preserve captured bindings in inlined callbacks](https://github.com/webpack/webpack/pull/24644) |
+| [Turborepo](https://github.com/vercel/turborepo/pulls?q=is%3Apr+is%3Amerged+author%3APcmhacker-piro) | 7 | [Propagate child exit codes from the CLI](https://github.com/vercel/turborepo/pull/14985) |
+| [Visual Studio Code](https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged+author%3APcmhacker-piro) | 2 | [Fix URI template path and fragment expansion](https://github.com/microsoft/vscode/pull/347410) |
 
+I have also contributed to FOSSASIA projects and participated in GirlScript Summer of Code.
 
+## Highlights
 
+- **GSSoC 2026:** Rank 28 overall.
+- **Google Student Ambassador 2026.**
+- **450+** problems solved on LeetCode.
 
+## Technical skills
 
-### 🤝 Connect
+| Area | Technologies |
+| --- | --- |
+| Languages | Java, C++, JavaScript, TypeScript |
+| Frontend | React, Tailwind CSS, Vite |
+| Backend & databases | Node.js, Express, PostgreSQL, MongoDB, Redis, Supabase |
+| DevOps & tooling | Git, GitHub Actions, Docker, Kubernetes, Vercel, Grafana |
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/prakash-meena-a46906324/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:pcmeena511@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.instagram.com/prakash_meena1307/">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-  <a href="https://github.com/Pcmhacker-piro">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+## Let's connect
 
----
+Interested in open-source collaboration, developer tooling and software engineering opportunities.
 
-<div align="center">
-  <i style="font-size:20px;">"When something is important enough, you do it even if the odds are not in your favor."</i>
-  <br/>
-  <sub style="font-size:15px;">— Elon Musk</sub>
-</div>
+[**LinkedIn**](https://www.linkedin.com/in/prakash-meena-a46906324/) · [**Email**](mailto:pcmeena511@gmail.com)
