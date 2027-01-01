@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="480" height="445" viewBox="0 0 480 445" role="img" aria-labelledby="title description">
+<title id="title">Novix UI — novixui.com</title>
+<desc id="description">Explore the open-source React UI library. The animated preview copies the code for a gradient button.</desc>
+<defs>
+<clipPath id="outer"><rect width="480" height="445" rx="20"/></clipPath>
+<linearGradient id="bg" ><stop offset="0.000" stop-color="#0e0d26"/><stop offset="0.500" stop-color="#19163d"/><stop offset="1.000" stop-color="#192453"/></linearGradient><linearGradient id="brand" ><stop offset="0.000" stop-color="#65caff"/><stop offset="1.000" stop-color="#9485ff"/></linearGradient><linearGradient id="action" ><stop offset="0.000" stop-color="#6151e7"/><stop offset="1.000" stop-color="#8353cf"/></linearGradient><linearGradient id="frame" x2="0" y2="1"><stop offset="0.000" stop-color="#25264c"/><stop offset="1.000" stop-color="#151732"/></linearGradient>
+<radialGradient id="bloom"><stop stop-color="#9274ff" stop-opacity=".55"/><stop offset="1" stop-color="#7b64ff" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><rect width="2" height="2" fill="#beb9ff" opacity=".24"/></pattern>
+<path id="spark" d="M-1-6H1V-2H2V-1H6V1H2V2H1V6H-1V2H-2V1H-6V-1H-2V-2H-1Z"/>
+<path id="star" d="M0-9 2.9-2.9 9-2.9 4 1.3 5.5 8 0 4.5-5.5 8-4 1.3-9-2.9-2.9-2.9Z"/>
+
+
+<style>
+text{font-family:Arial,Helvetica,sans-serif}
+.mono{font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+
+.spark{animation:shine 2.6s ease-in-out infinite alternate}
+@keyframes shine{from{opacity:.32}to{opacity:1}}
+.arrow{animation:go 3s ease-in-out infinite}
+@keyframes go{0%,45%,100%{transform:translate(0,0)}63%{transform:translate(4px,-4px)}77%{transform:translate(0,0)}88%{transform:translate(2px,-2px)}}
+.mouse{animation:mouse 7.2s ease-in-out infinite;transform-origin:879px 200px}
+@keyframes mouse{0%,100%{transform:translate(0,0)}15%,19%{transform:translate(-16px,-90px)}20%{transform:translate(-16px,-90px) scale(.76)}23%,28%{transform:translate(-16px,-90px)}43%,46%{transform:translate(-65px,-30px)}48%{transform:translate(-65px,-30px) scale(.76)}51%,56%{transform:translate(-65px,-30px)}68%,91%{transform:translate(12px,-3px)}}
+.knob{animation:toggle 7.2s ease-in-out infinite}
+@keyframes toggle{0%,20%,88%,100%{transform:translateX(0)}24%,84%{transform:translateX(28px)}}
+.color{opacity:0;animation:color 7.2s ease-in-out infinite}
+@keyframes color{0%,20%,88%,100%{opacity:0}24%,84%{opacity:1}}
+.copied{opacity:0;animation:copied 7.2s ease-in-out infinite}
+@keyframes copied{0%,48%,80%,100%{opacity:0}50%,77%{opacity:1}}
+.copy{animation:uncopy 7.2s ease-in-out infinite}
+@keyframes uncopy{0%,48%,80%,100%{opacity:1}50%,77%{opacity:0}}
+.press{transform-origin:758px 164px;animation:press 7.2s ease-in-out infinite}
+@keyframes press{0%,46%,51%,100%{transform:scale(1)}48%{transform:scale(.95)}}
+.float{animation:float 3.6s ease-in-out alternate infinite}
+@keyframes float{from{transform:translateY(-4px)}to{transform:translateY(5px)}}
+
+
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+</defs>
+<g clip-path="url(#outer)">
+<rect x="0" y="0" width="480" height="445" rx="0" fill="url(#bg)" /><rect x="0" y="0" width="480" height="445" rx="0" fill="url(#grid)" /><ellipse cx="278" cy="289" rx="310" ry="220" fill="url(#bloom)"/><g transform="translate(36 -10)">
+<g class="spark"><circle cx="9" cy="51" r="9" fill="#68f5cb" opacity=".13"/><circle cx="9" cy="51" r="5" fill="#68f5cb"/></g>
+<text x="29" y="57" fill="#8fead3" font-size="18" letter-spacing="2" font-weight="bold" class="mono">OPEN SOURCE / MIT</text>
+<text x="0" y="128" font-size="68" font-weight="bold" letter-spacing="-3.6" fill="#f9f9ff">novix<tspan fill="url(#brand)">ui</tspan><tspan font-size="49" letter-spacing="-2" fill="#ccccf5">.com</tspan></text>
+<text x="2" y="166" font-size="22" fill="#dbd8fb">3,632 UI examples · 918 design previews</text>
+</g><g transform="translate(-519 172)"><g class="float">
+<rect x="597" y="44" width="332" height="199" rx="21" stroke="#595798" fill="#1b1a44" transform="rotate(6 763 144)"/>
+<rect x="584" y="37" width="332" height="199" rx="20" stroke="#8981d5" fill="#262754" transform="rotate(-5 750 136)"/>
+<rect x="589" y="26" width="336" height="204" rx="18" stroke="#8d87cf" stroke-width="1.5" fill="url(#frame)"/>
+<path d="M590 68h334" stroke="#45446c"/>
+<circle cx="611" cy="48" r="4" fill="#fd9489"/><circle cx="625" cy="48" r="4" fill="#ffda95"/><circle cx="639" cy="48" r="4" fill="#6decc7"/>
+<text x="668" y="53" font-size="14" class="mono" fill="#c3c2eb">Button.tsx</text>
+<path d="M886 42l-6 6 6 6m11-12 6 6-6 6" stroke="#aeb1d4" fill="none" stroke-width="2"/>
+<text x="620" y="112" font-size="17" fill="#eeeaff" font-weight="bold">Gradient</text>
+<rect x="834" y="89" width="58" height="30" rx="15" fill="#494868"/>
+<rect class="color" x="834" y="89" width="58" height="30" rx="15" fill="#7762f7"/>
+<circle class="knob" cx="849" cy="104" r="11" fill="#fff"/>
+<g class="press">
+<rect x="620" y="139" width="272" height="53" rx="12" fill="#48456d" stroke="#605d88"/>
+<rect class="color" x="620" y="139" width="272" height="53" rx="12" fill="url(#action)"/>
+<g class="copy">
+<rect x="692" y="154" width="14" height="17" rx="3" fill="none" stroke="#dfdbff" stroke-width="2"/>
+<rect x="698" y="160" width="14" height="17" rx="3" fill="#514d7e" stroke="#fff" stroke-width="2"/>
+<text x="727" y="172" font-size="19" font-weight="bold" fill="#fff">Copy code</text>
+</g>
+<g class="copied">
+<rect x="620" y="139" width="272" height="53" rx="12" fill="#10524e" stroke="#5cdabb"/>
+<path d="M710 165l7 7 13-15" stroke="#79ffdb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="742" y="172" font-size="19" font-weight="bold" fill="#bcffe8">Copied!</text>
+</g>
+</g>
+<path class="mouse" d="M879 200l28 14-12 3-6 12Z" stroke="#0d1029" stroke-linejoin="round" stroke-width="2.4" fill="#fffaf7"/>
+</g></g>
+</g>
+</svg>
