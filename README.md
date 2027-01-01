@@ -8,8 +8,8 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/prakash-meena-a46906324/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-4c5bae?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"></a>
   <a href="mailto:pcmeena511@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-24243d?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"></a>
-  <a href="https://x.com/pcmeena511"><img alt="X" src="./assets/x.svg" width="38" height="28"></a>
-  <a href="https://www.instagram.com/prakash_meena1307/"><img alt="Instagram" src="./assets/instagram.svg" width="38" height="28"></a>
+  <a href="https://x.com/pcmeena511"><img alt="X" src="./assets/x.svg" width="91" height="28"></a>
+  <a href="https://www.instagram.com/prakash_meena1307/"><img alt="Instagram" src="./assets/instagram.svg" width="91" height="28"></a>
   <a href="https://novixui.com"><img alt="Novix UI" src="https://img.shields.io/badge/novixui.com-6753bb?style=for-the-badge"></a>
 </p>
 

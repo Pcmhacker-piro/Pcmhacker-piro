@@ -1,8 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="38" height="28" viewBox="0 0 38 28" role="img" aria-label="Instagram">
-  <rect width="38" height="28" fill="#A72C68"/>
-  <g fill="none" stroke="white" stroke-width="1.4">
-    <rect x="12.5" y="7.5" width="13" height="13" rx="3.8"/>
-    <circle cx="19" cy="14" r="3.15"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="91" height="28" viewBox="0 0 91 28" role="img" aria-label="Instagram">
+  <rect width="91" height="28" fill="#A72C68"/>
+  <g transform="translate(45.5 14) scale(1.2) translate(-19 -14)">
+    <g fill="none" stroke="white" stroke-width="1.4">
+      <rect x="12.5" y="7.5" width="13" height="13" rx="3.8"/>
+      <circle cx="19" cy="14" r="3.15"/>
+    </g>
+    <circle cx="22.95" cy="10.05" r="0.9" fill="white"/>
   </g>
-  <circle cx="22.95" cy="10.05" r="0.9" fill="white"/>
 </svg>
