@@ -1,31 +1,29 @@
-# Hi, I'm Prakash Meena 👋
+![Prakash Meena — Full-stack developer, open-source contributor, IIIT Dharwad](assets/profile-hero.svg)
 
-**Computer Science undergraduate at IIIT Dharwad · Open-source contributor · Creator of Novix UI**
+<p align="center">
+  <a href="https://www.linkedin.com/in/prakash-meena-a46906324/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-2563eb?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"></a>
+  <a href="https://leetcode.com/u/Prakash_meena/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-1e293b?style=for-the-badge&amp;logo=leetcode&amp;logoColor=FFA116"></a>
+  <a href="mailto:pcmeena511@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-1e293b?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"></a>
+  <a href="https://novixui.com"><img alt="Novix UI" src="https://img.shields.io/badge/novixui.com-4f46e5?style=for-the-badge"></a>
+</p>
 
-I build developer tools and full-stack web applications, with an interest in backend engineering, system design and DevOps. I'm currently pursuing my B.Tech in Computer Science (2024–2028) and open to software engineering internship opportunities.
-
-[LinkedIn](https://www.linkedin.com/in/prakash-meena-a46906324/) · [Email](mailto:pcmeena511@gmail.com) · [LeetCode](https://leetcode.com/u/Prakash_meena/) · [Novix UI](https://novixui.com)
-
----
+I build developer tools and full-stack web applications, with a focus on backend engineering, system design and DevOps. Currently pursuing my B.Tech in Computer Science at IIIT Dharwad (2024–2028) and **open to software engineering internships**.
 
 ## Featured project — Novix UI
 
-[![Website](https://img.shields.io/badge/Website-novixui.com-2563eb?style=flat-square)](https://novixui.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Open%20Source-24292f?style=flat-square&logo=github)](https://github.com/Pcmhacker-piro/novixui)
-[![React package](https://img.shields.io/npm/v/@novix-ui/react?label=React%20package&style=flat-square)](https://www.npmjs.com/package/@novix-ui/react)
-[![CLI](https://img.shields.io/npm/v/@novix-ui/cli?label=CLI&style=flat-square)](https://www.npmjs.com/package/@novix-ui/cli)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](https://github.com/Pcmhacker-piro/novixui/blob/main/LICENSE)
+[![Novix UI — MIT-licensed open-source library at novixui.com](assets/novix-ui.svg)](https://novixui.com)
 
-An **MIT-licensed, open-source UI library** for React 19, TypeScript and Tailwind CSS v4, built to help developers create interfaces faster.
+**Novix UI is open for contributions!** An MIT-licensed UI library for React 19, TypeScript and Tailwind CSS v4, with 3,600+ UI examples and 918 design previews across 80 catalog entries.
 
-- 3,600+ UI examples and 918 design previews across 80 catalog entries.
-- Reusable React components, light/dark theming, interactive playground and documentation.
-- Published React and CLI packages on npm with automated testing and release workflows.
-- Production engineering experience with CI/CD, performance optimization and uptime monitoring.
+- Interactive previews, reusable components, light/dark themes and documentation.
+- Published React and CLI packages with automated testing and releases.
+- Production CI/CD, uptime monitoring, and performance optimization.
 
-**[Explore novixui.com](https://novixui.com) · [Source code](https://github.com/Pcmhacker-piro/novixui) · [Contribute](https://github.com/Pcmhacker-piro/novixui/blob/main/CONTRIBUTING.md)**
+[![React package](https://img.shields.io/npm/v/@novix-ui/react?label=React%20package&style=flat-square&color=2563eb)](https://www.npmjs.com/package/@novix-ui/react)
+[![CLI](https://img.shields.io/npm/v/@novix-ui/cli?label=CLI&style=flat-square&color=2563eb)](https://www.npmjs.com/package/@novix-ui/cli)
+[![MIT License](https://img.shields.io/badge/License-MIT-22c55e?style=flat-square)](https://github.com/Pcmhacker-piro/novixui/blob/main/LICENSE)
 
-Contributions, feedback and new ideas are welcome!
+**[Explore novixui.com](https://novixui.com) · [Public GitHub repository](https://github.com/Pcmhacker-piro/novixui) · [Contribution guide](https://github.com/Pcmhacker-piro/novixui/blob/main/CONTRIBUTING.md) · [Good first issues](https://github.com/Pcmhacker-piro/novixui/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22)**
 
 ## Open-source contributions
 
@@ -41,9 +39,9 @@ I have also contributed to FOSSASIA projects and participated in GirlScript Summ
 
 ## Highlights
 
-- **GSSoC 2026:** Rank 28 overall.
-- **Google Student Ambassador 2026.**
-- **450+** problems solved on LeetCode.
+| 🏆 GSSoC 2026 | 🎓 Google Student Ambassador | 💻 Competitive programming |
+| :---: | :---: | :---: |
+| **Rank #28 overall** | **2026 cohort** | **450+ LeetCode problems** |
 
 ## Technical skills
 
