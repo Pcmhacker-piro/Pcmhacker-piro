@@ -38,7 +38,6 @@ I created **[Novix UI](https://novixui.com)**, an [MIT-licensed](https://github.
 | webpack | <picture><img alt="Merged PRs in webpack" src="https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Amerged%20author%3APcmhacker-piro%20repo%3Awebpack%2Fwebpack&amp;style=flat&amp;label=merged&amp;labelColor=242642&amp;color=6454b6"></picture> |
 | Turborepo | <picture><img alt="Merged PRs in Turborepo" src="https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Amerged%20author%3APcmhacker-piro%20repo%3Avercel%2Fturborepo&amp;style=flat&amp;label=merged&amp;labelColor=242642&amp;color=6454b6"></picture> |
 | Visual Studio Code | <picture><img alt="Merged PRs in Visual Studio Code" src="https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Amerged%20author%3APcmhacker-piro%20repo%3Amicrosoft%2Fvscode&amp;style=flat&amp;label=merged&amp;labelColor=242642&amp;color=6454b6"></picture> |
-| **Total** | <picture><img alt="Total merged PRs across these three projects" src="https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Amerged%20author%3APcmhacker-piro%20repo%3Awebpack%2Fwebpack%20repo%3Avercel%2Fturborepo%20repo%3Amicrosoft%2Fvscode&amp;style=flat&amp;label=merged&amp;labelColor=242642&amp;color=137765"></picture> |
 
 I’ve also contributed to [FOSSASIA](https://github.com/fossasia), participated in GirlScript Summer of Code 2026 and served as a Google Student Ambassador in 2026.
 
