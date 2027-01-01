@@ -33,13 +33,12 @@ I created **[Novix UI](https://novixui.com)**, an [MIT-licensed](https://github.
 
 ## Open-source contributions
 
-As of January 2027, I’ve had **18 pull requests merged** across these three projects.
-
-| Project | Merged PRs | Selected contribution |
-| --- | ---: | --- |
-| [webpack](https://github.com/webpack/webpack/pulls?q=is%3Apr+is%3Amerged+author%3APcmhacker-piro) | 9 | [Preserve captured bindings in inlined callbacks](https://github.com/webpack/webpack/pull/24644) |
-| [Turborepo](https://github.com/vercel/turborepo/pulls?q=is%3Apr+is%3Amerged+author%3APcmhacker-piro) | 7 | [Preserve Yarn v1 integrity hashes during `turbo prune`](https://github.com/vercel/turborepo/pull/15348) |
-| [Visual Studio Code](https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged+author%3APcmhacker-piro) | 2 | [Fix path separators and empty fragments in URI templates](https://github.com/microsoft/vscode/pull/347410) |
+| Project | Pull requests |
+| --- | :---: |
+| [webpack](https://github.com/webpack/webpack/pulls?q=is%3Apr%20is%3Amerged%20author%3APcmhacker-piro) | [![Merged PRs in webpack](https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Amerged%20author%3APcmhacker-piro%20repo%3Awebpack%2Fwebpack&style=flat&label=merged&labelColor=242642&color=6454b6)](https://github.com/webpack/webpack/pulls?q=is%3Apr%20is%3Amerged%20author%3APcmhacker-piro) |
+| [Turborepo](https://github.com/vercel/turborepo/pulls?q=is%3Apr%20is%3Amerged%20author%3APcmhacker-piro) | [![Merged PRs in Turborepo](https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Amerged%20author%3APcmhacker-piro%20repo%3Avercel%2Fturborepo&style=flat&label=merged&labelColor=242642&color=6454b6)](https://github.com/vercel/turborepo/pulls?q=is%3Apr%20is%3Amerged%20author%3APcmhacker-piro) |
+| [Visual Studio Code](https://github.com/microsoft/vscode/pulls?q=is%3Apr%20is%3Amerged%20author%3APcmhacker-piro) | [![Merged PRs in Visual Studio Code](https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Amerged%20author%3APcmhacker-piro%20repo%3Amicrosoft%2Fvscode&style=flat&label=merged&labelColor=242642&color=6454b6)](https://github.com/microsoft/vscode/pulls?q=is%3Apr%20is%3Amerged%20author%3APcmhacker-piro) |
+| **[Total](https://github.com/search?q=is%3Apr%20is%3Amerged%20author%3APcmhacker-piro%20repo%3Awebpack%2Fwebpack%20repo%3Avercel%2Fturborepo%20repo%3Amicrosoft%2Fvscode&type=pullrequests)** | [![Total merged PRs across these three projects](https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Amerged%20author%3APcmhacker-piro%20repo%3Awebpack%2Fwebpack%20repo%3Avercel%2Fturborepo%20repo%3Amicrosoft%2Fvscode&style=flat&label=merged&labelColor=242642&color=137765)](https://github.com/search?q=is%3Apr%20is%3Amerged%20author%3APcmhacker-piro%20repo%3Awebpack%2Fwebpack%20repo%3Avercel%2Fturborepo%20repo%3Amicrosoft%2Fvscode&type=pullrequests) |
 
 I’ve also contributed to [FOSSASIA](https://github.com/fossasia), participated in GirlScript Summer of Code 2026 and served as a Google Student Ambassador in 2026.
 
@@ -47,5 +46,5 @@ I’ve also contributed to [FOSSASIA](https://github.com/fossasia), participated
 
 <picture>
   <source media="(max-width: 650px)" srcset="./assets/skill-keys-mobile.svg">
-  <img src="./assets/skill-keys.svg" width="100%" alt="Java, C++, JavaScript, TypeScript, React, Tailwind CSS, Vite, Node.js, Express, PostgreSQL, MongoDB, Redis, Supabase, Git, GitHub Actions, Docker, Kubernetes, Vercel and Grafana">
+  <img src="./assets/skill-keys.svg" width="100%" alt="C++, Java, JavaScript, TypeScript, React, Tailwind CSS, Vite, Node.js, Express, PostgreSQL, MongoDB, Redis, Supabase, Git, GitHub Actions, Docker, Kubernetes, Vercel and Grafana">
 </picture>
