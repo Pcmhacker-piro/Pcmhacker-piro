@@ -1,7 +1,9 @@
-<picture>
-  <source media="(max-width: 650px)" srcset="./assets/profile-hero-mobile.svg">
-  <img src="./assets/profile-hero.svg" width="100%" alt="Prakash Meena — Full-stack developer, open-source contributor and creator of Novix UI">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(max-width: 650px)" srcset="./assets/profile-hero-mobile.svg">
+    <img src="./assets/profile-hero.svg" width="100%" alt="Prakash Meena — Full-stack developer, open-source contributor and creator of Novix UI">
+  </picture>
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/prakash-meena-a46906324/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-4c5bae?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"></a>
@@ -9,34 +11,41 @@
   <a href="https://novixui.com"><img alt="Novix UI" src="https://img.shields.io/badge/novixui.com-6753bb?style=for-the-badge"></a>
 </p>
 
-I build developer tools and full-stack apps. I’m studying computer science at IIIT Dharwad (2024–2028) and **open to software engineering internships**.
+I build developer tools and full-stack apps. I’m a computer science student at IIIT Dharwad (class of 2028) and **open to software engineering internships**.
 
-<a href="https://novixui.com">
-<picture>
-  <source media="(max-width: 650px)" srcset="./assets/novix-ui-mobile.svg">
-  <img src="./assets/novix-ui.svg" width="100%" alt="Explore novixui.com — an MIT-licensed, open-source React library with 3,632 UI examples and 918 design previews">
-</picture>
-</a>
+## Featured project · Novix UI
 
-I created **[Novix UI](https://novixui.com)**, an [MIT-licensed](https://github.com/Pcmhacker-piro/novixui/blob/main/LICENSE), open-source React library. You can preview a component, customize it and copy the code into your project. I maintain the [React package](https://www.npmjs.com/package/@novix-ui/react) and [CLI](https://www.npmjs.com/package/@novix-ui/cli) and automate their tests and releases.
+<p align="center">
+  <a href="https://novixui.com">
+    <picture>
+      <source media="(max-width: 650px)" srcset="./assets/novix-ui-mobile.svg">
+      <img src="./assets/novix-ui.svg" width="100%" alt="Novix UI at novixui.com. Customize and copy a button, or run novix init and novix add button in the CLI.">
+    </picture>
+  </a>
+</p>
+
+I created **[Novix UI](https://novixui.com)**, an [MIT-licensed](https://github.com/Pcmhacker-piro/novixui/blob/main/LICENSE) open-source React library. I maintain the [React package](https://www.npmjs.com/package/@novix-ui/react) and [CLI](https://www.npmjs.com/package/@novix-ui/cli) and automate testing and releases for both.
+
+- **Copy and paste** — Preview a component on [novixui.com](https://novixui.com), customize it and copy the code into your app.
+- **CLI** — With the CLI installed, run `novix init` for the stylesheet and `novix add button` for a local `Button` import. [Setup guide](https://github.com/Pcmhacker-piro/novixui#novix-ui-cli)
 
 **[View the source](https://github.com/Pcmhacker-piro/novixui)** · [Find a good first issue](https://github.com/Pcmhacker-piro/novixui/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22) · [Read the contribution guide](https://github.com/Pcmhacker-piro/novixui/blob/main/CONTRIBUTING.md)
 
-## My toolkit
+## Open-source contributions
+
+As of January 2027, I’ve had **18 pull requests merged** across these three projects.
+
+| Project | Merged PRs | Selected contribution |
+| --- | ---: | --- |
+| [webpack](https://github.com/webpack/webpack/pulls?q=is%3Apr+is%3Amerged+author%3APcmhacker-piro) | 9 | [Preserve captured bindings in inlined callbacks](https://github.com/webpack/webpack/pull/24644) |
+| [Turborepo](https://github.com/vercel/turborepo/pulls?q=is%3Apr+is%3Amerged+author%3APcmhacker-piro) | 7 | [Preserve Yarn v1 integrity hashes during `turbo prune`](https://github.com/vercel/turborepo/pull/15348) |
+| [Visual Studio Code](https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged+author%3APcmhacker-piro) | 2 | [Fix path separators and empty fragments in URI templates](https://github.com/microsoft/vscode/pull/347410) |
+
+I’ve also contributed to [FOSSASIA](https://github.com/fossasia), participated in GirlScript Summer of Code 2026 and served as a Google Student Ambassador in 2026.
+
+## Technical skills
 
 <picture>
   <source media="(max-width: 650px)" srcset="./assets/skill-keys-mobile.svg">
   <img src="./assets/skill-keys.svg" width="100%" alt="Java, C++, JavaScript, TypeScript, React, Tailwind CSS, Vite, Node.js, Express, PostgreSQL, MongoDB, Redis, Supabase, Git, GitHub Actions, Docker, Kubernetes, Vercel and Grafana">
 </picture>
-
-## Open-source contributions
-
-I’ve had **18 pull requests merged** across these three projects as of January 2027.
-
-| Project | Merged PRs | Selected contribution |
-| --- | ---: | --- |
-| [webpack](https://github.com/webpack/webpack/pulls?q=is%3Apr+is%3Amerged+author%3APcmhacker-piro) | 9 | [Preserve captured bindings in inlined callbacks](https://github.com/webpack/webpack/pull/24644) |
-| [Turborepo](https://github.com/vercel/turborepo/pulls?q=is%3Apr+is%3Amerged+author%3APcmhacker-piro) | 7 | [Propagate the child exit code from `turbo gen`](https://github.com/vercel/turborepo/pull/14985) |
-| [Visual Studio Code](https://github.com/microsoft/vscode/pulls?q=is%3Apr+is%3Amerged+author%3APcmhacker-piro) | 2 | [Fix path separators and empty fragments in URI templates](https://github.com/microsoft/vscode/pull/347410) |
-
-I’ve also contributed to [FOSSASIA](https://github.com/fossasia), participated in GirlScript Summer of Code 2026 and served as a Google Student Ambassador in 2026.

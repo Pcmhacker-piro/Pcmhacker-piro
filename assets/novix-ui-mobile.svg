@@ -1,13 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="480" height="445" viewBox="0 0 480 445" role="img" aria-labelledby="title description">
 <title id="title">Novix UI — novixui.com</title>
-<desc id="description">Explore the open-source React UI library. The animated preview copies the code for a gradient button.</desc>
+<desc id="description">Use Novix UI by copying a customized button or by running novix init and novix add button with the installed CLI. The preview repeats.</desc>
 <defs>
 <clipPath id="outer"><rect width="480" height="445" rx="20"/></clipPath>
 <linearGradient id="bg" ><stop offset="0.000" stop-color="#0e0d26"/><stop offset="0.500" stop-color="#19163d"/><stop offset="1.000" stop-color="#192453"/></linearGradient><linearGradient id="brand" ><stop offset="0.000" stop-color="#65caff"/><stop offset="1.000" stop-color="#9485ff"/></linearGradient><linearGradient id="action" ><stop offset="0.000" stop-color="#6151e7"/><stop offset="1.000" stop-color="#8353cf"/></linearGradient><linearGradient id="frame" x2="0" y2="1"><stop offset="0.000" stop-color="#25264c"/><stop offset="1.000" stop-color="#151732"/></linearGradient>
 <radialGradient id="bloom"><stop stop-color="#9274ff" stop-opacity=".55"/><stop offset="1" stop-color="#7b64ff" stop-opacity="0"/></radialGradient>
 <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><rect width="2" height="2" fill="#beb9ff" opacity=".24"/></pattern>
 <path id="spark" d="M-1-6H1V-2H2V-1H6V1H2V2H1V6H-1V2H-2V1H-6V-1H-2V-2H-1Z"/>
-<path id="star" d="M0-9 2.9-2.9 9-2.9 4 1.3 5.5 8 0 4.5-5.5 8-4 1.3-9-2.9-2.9-2.9Z"/>
+<clipPath id="initLine"><rect class="first" x="631" y="78" width="108" height="32"/></clipPath>
+<clipPath id="addLine"><rect class="second" x="631" y="137" width="172.8" height="32"/></clipPath>
 
 
 <style>
@@ -18,22 +19,46 @@ text{font-family:Arial,Helvetica,sans-serif}
 @keyframes shine{from{opacity:.32}to{opacity:1}}
 .arrow{animation:go 3s ease-in-out infinite}
 @keyframes go{0%,45%,100%{transform:translate(0,0)}63%{transform:translate(4px,-4px)}77%{transform:translate(0,0)}88%{transform:translate(2px,-2px)}}
-.mouse{animation:mouse 7.2s ease-in-out infinite;transform-origin:879px 200px}
-@keyframes mouse{0%,100%{transform:translate(0,0)}15%,19%{transform:translate(-16px,-90px)}20%{transform:translate(-16px,-90px) scale(.76)}23%,28%{transform:translate(-16px,-90px)}43%,46%{transform:translate(-65px,-30px)}48%{transform:translate(-65px,-30px) scale(.76)}51%,56%{transform:translate(-65px,-30px)}68%,91%{transform:translate(12px,-3px)}}
-.knob{animation:toggle 7.2s ease-in-out infinite}
-@keyframes toggle{0%,20%,88%,100%{transform:translateX(0)}24%,84%{transform:translateX(28px)}}
-.color{opacity:0;animation:color 7.2s ease-in-out infinite}
-@keyframes color{0%,20%,88%,100%{opacity:0}24%,84%{opacity:1}}
-.copied{opacity:0;animation:copied 7.2s ease-in-out infinite}
-@keyframes copied{0%,48%,80%,100%{opacity:0}50%,77%{opacity:1}}
-.copy{animation:uncopy 7.2s ease-in-out infinite}
-@keyframes uncopy{0%,48%,80%,100%{opacity:1}50%,77%{opacity:0}}
-.press{transform-origin:758px 164px;animation:press 7.2s ease-in-out infinite}
-@keyframes press{0%,46%,51%,100%{transform:scale(1)}48%{transform:scale(.95)}}
-.float{animation:float 3.6s ease-in-out alternate infinite}
-@keyframes float{from{transform:translateY(-4px)}to{transform:translateY(5px)}}
 
-
+/* One 12-second timeline for the two ways to use Novix UI. */
+.demo{animation:showDemo 12s ease-in-out infinite}
+@keyframes showDemo{0%,40%,100%{opacity:1;transform:translateY(0)}43%{opacity:0;transform:translateY(-7px)}44%,97%{opacity:0;transform:translateY(7px)}}
+.terminal{opacity:0;animation:showCLI 12s ease-in-out infinite}
+@keyframes showCLI{0%,42%,100%{opacity:0;transform:translateY(7px)}46%,94%{opacity:1;transform:translateY(0)}97%,99%{opacity:0;transform:translateY(-7px)}}
+.mouse{animation:mouse 12s ease-in-out infinite;transform-origin:879px 200px}
+@keyframes mouse{0%,53%,100%{transform:translate(0,0)}8%,10%{transform:translate(-16px,-98px)}11%{transform:translate(-16px,-98px) scale(.76)}12.5%,16%{transform:translate(-16px,-98px)}23%,25%{transform:translate(-65px,-33px)}26%{transform:translate(-65px,-33px) scale(.76)}27.5%,29%{transform:translate(-65px,-33px)}35%,44%{transform:translate(9px,-7px)}}
+.knob{animation:toggle 12s ease-in-out infinite}
+@keyframes toggle{0%,11%,52%,100%{transform:translateX(0)}13%,45%{transform:translateX(28px)}}
+.color{opacity:0;animation:color 12s ease-in-out infinite}
+@keyframes color{0%,11%,52%,100%{opacity:0}13%,45%{opacity:1}}
+.copied{opacity:0;animation:copied 12s ease-in-out infinite}
+@keyframes copied{0%,26%,50%,100%{opacity:0}27.5%,45%{opacity:1}}
+.copy{animation:uncopy 12s ease-in-out infinite}
+@keyframes uncopy{0%,26%,50%,100%{opacity:1}27.5%,45%{opacity:0}}
+.press{transform-origin:758px 164px;animation:press 12s ease-in-out infinite}
+@keyframes press{0%,25%,28%,100%{transform:scale(1)}26%{transform:scale(.95)}}
+.float{animation:float 3s ease-in-out alternate infinite}
+@keyframes float{from{transform:translateY(-3px)}to{transform:translateY(4px)}}
+.first{animation:first 12s steps(10,end) infinite}
+@keyframes first{0%,47%,100%{width:0px}56%,98%{width:108px}}
+.second{animation:second 12s steps(16,end) infinite}
+@keyframes second{0%,66%,100%{width:0px}79%,98%{width:172.8px}}
+.caret{animation:blink 1s step-end infinite}
+@keyframes blink{0%,60%,100%{opacity:1}61%,99%{opacity:0}}
+.caret1{animation:cursor1 12s steps(10,end) infinite}
+@keyframes cursor1{0%,47%{transform:translateX(0);opacity:1}56%,58%{transform:translateX(108px);opacity:1}58.1%,100%{transform:translateX(108px);opacity:0}}
+.caret2{animation:cursor2 12s steps(16,end) infinite}
+@keyframes cursor2{0%,66%{transform:translateX(0);opacity:1}79%,81%{transform:translateX(172.8px);opacity:1}81.1%,100%{transform:translateX(172.8px);opacity:0}}
+.created1{animation:created1 12s ease-out infinite}
+@keyframes created1{0%,58%,100%{opacity:0;transform:translateY(4px)}60%,98%{opacity:1;transform:translateY(0)}}
+.cmd2{animation:prompt 12s ease-out infinite}
+@keyframes prompt{0%,63%,100%{opacity:0}64%,98%{opacity:1}}
+.created2{animation:created2 12s ease-out infinite}
+@keyframes created2{0%,81%,100%{opacity:0;transform:translateY(4px)}83%,98%{opacity:1;transform:translateY(0)}}
+.bar1{animation:bar1 12s linear infinite}
+@keyframes bar1{0%,100%{width:0px}42%,96%{width:117px}}
+.bar2{animation:bar2 12s linear infinite}
+@keyframes bar2{0%,42%,100%{width:0px}96%{width:117px}}
 @media (prefers-reduced-motion: reduce){*{animation:none!important}}
 </style>
 </defs>
@@ -49,6 +74,7 @@ text{font-family:Arial,Helvetica,sans-serif}
 <rect x="589" y="26" width="336" height="204" rx="18" stroke="#8d87cf" stroke-width="1.5" fill="url(#frame)"/>
 <path d="M590 68h334" stroke="#45446c"/>
 <circle cx="611" cy="48" r="4" fill="#fd9489"/><circle cx="625" cy="48" r="4" fill="#ffda95"/><circle cx="639" cy="48" r="4" fill="#6decc7"/>
+<g class="demo">
 <text x="668" y="53" font-size="14" class="mono" fill="#c3c2eb">Button.tsx</text>
 <path d="M886 42l-6 6 6 6m11-12 6 6-6 6" stroke="#aeb1d4" fill="none" stroke-width="2"/>
 <text x="620" y="112" font-size="17" fill="#eeeaff" font-weight="bold">Gradient</text>
@@ -70,6 +96,33 @@ text{font-family:Arial,Helvetica,sans-serif}
 </g>
 </g>
 <path class="mouse" d="M879 200l28 14-12 3-6 12Z" stroke="#0d1029" stroke-linejoin="round" stroke-width="2.4" fill="#fffaf7"/>
+</g>
+<g class="terminal">
+  <text x="668" y="53" font-size="15" class="mono" fill="#d4d3ff">Novix CLI</text>
+  <path d="M881 42l6 6-6 6m10 0h10" stroke="#9bf5d4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  <g font-size="18">
+    <text class="mono" x="610" y="100" fill="#a89afb">$</text>
+    <g clip-path="url(#initLine)">
+      <text class="mono" x="631" y="100" fill="#f0eeff" textLength="108" lengthAdjust="spacingAndGlyphs"><tspan fill="#9adedf">novix</tspan> init</text>
+    </g>
+    <g class="caret1"><rect class="caret" x="632" y="85" height="18" width="8" fill="#b8bbff"/></g>
+    <text class="created1 mono" x="610" y="125" font-size="15.6" fill="#d6d9ef"><tspan fill="#68edbd">created</tspan><tspan x="693">src/novix.css</tspan></text>
+    <g class="cmd2">
+      <text class="mono" x="610" y="159" fill="#a89afb">$</text>
+      <g clip-path="url(#addLine)">
+        <text class="mono" x="631" y="159" fill="#f0eeff" textLength="172.8" lengthAdjust="spacingAndGlyphs"><tspan fill="#9adedf">novix</tspan> add <tspan fill="#ffcc9e">button</tspan></text>
+      </g>
+      <g class="caret2"><rect class="caret" x="632" y="144" height="18" width="8" fill="#b8bbff"/></g>
+    </g>
+    <text class="created2 mono" x="610" y="184" font-size="15.6" fill="#d6d9ef"><tspan fill="#68edbd">created</tspan><tspan x="693">src/nova/ui/button.ts</tspan></text>
+  </g>
+</g>
+<g fill="#444567">
+  <rect x="620" y="211" width="117" height="3" rx="1.5"/>
+  <rect x="745" y="211" width="117" height="3" rx="1.5"/>
+  <rect class="bar1" x="620" y="211" width="117" height="3" rx="1.5" fill="#ab9cff"/>
+  <rect class="bar2" x="745" y="211" width="0" height="3" rx="1.5" fill="#63e7c0"/>
+</g>
 </g></g>
 </g>
 </svg>
